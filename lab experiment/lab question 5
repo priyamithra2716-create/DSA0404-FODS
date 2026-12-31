@@ -1,0 +1,13 @@
+import numpy as np
+
+fuel_efficiency = np.array([20, 25, 30, 35, 40])
+
+average = np.mean(fuel_efficiency)
+
+car1 = 25
+car2 = 35
+
+improvement = ((car2 - car1) / car1) * 100
+
+print("Average Fuel Efficiency:", average)
+print("Percentage Improvement:", improvement, "%")
